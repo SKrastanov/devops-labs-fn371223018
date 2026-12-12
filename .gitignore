@@ -24,3 +24,11 @@ venv/
 
 # MkDocs build output
 site/
+
+# Terraform
+.terraform/
+*.tfstate*
+*.tfplan
+
+# Generated Lambda packages
+cloud/lambda/*.zip
